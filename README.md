@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Sreyleak Deth</h1>
-<h3 align="center">A Passionate Software Engineering Student From Cambodia</h3>
+<h3 align="center">A Passionate Software Engineering From Cambodia</h3>
 
 
 
